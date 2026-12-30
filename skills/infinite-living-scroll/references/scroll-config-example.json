@@ -1,0 +1,99 @@
+{
+  "project": "my_hometown_living_scroll",
+  "canvas_height": 1728,
+  "bands": [0, 858, 1296, 1728],
+  "stitch": {
+    "spans": [
+      { "path": "spans/span_01.png", "width": 1728, "overlap_left": 0 },
+      { "path": "spans/span_02.png", "width": 1728, "overlap_left": 432 },
+      { "path": "spans/span_03.png", "width": 1728, "overlap_left": 432 }
+    ],
+    "closing_seam": {
+      "path": "spans/closing_seam.png",
+      "width": 1296,
+      "overlap_left": 324,
+      "overlap_right": 260
+    },
+    "lab_strength": 0.85,
+    "crispness": 0.12
+  },
+  "render": {
+    "panorama": "master_panorama.png",
+    "fps": 24,
+    "duration_sec": 36.0,
+    "viewport_width": 1296,
+    "output_width": 1080,
+    "output_height": 1440,
+    "crf": 17,
+    "micro_stages": [
+      {
+        "name": "tea_house_f2",
+        "sheet": "rooms/tea_house_2x2.png",
+        "box": [620, 460, 960, 740],
+        "cycles_per_loop": 12,
+        "phase_offset": 0,
+        "feather_px": 14,
+        "align_phase": true
+      }
+    ],
+    "sprites": [
+      {
+        "name": "night_boat",
+        "sheet": "sprites/boat_2x2_green.png",
+        "target_height": 110,
+        "anchor_mode": "union_bottom",
+        "cycles_per_loop": 18,
+        "motion": "antipode_travel",
+        "t_center_sec": 12.0,
+        "t_span_sec": 10.0,
+        "x_start": 1100,
+        "x_end": 2250,
+        "y_base": 1540,
+        "bob_amp_px": 3.5,
+        "bob_cycles": 12,
+        "shadow_rx": 48,
+        "shadow_ry": 9,
+        "shadow_alpha": 0.25
+      }
+    ],
+    "lanterns": [
+      { "x": 420, "y": 1020, "radius": 26, "sway_amp_px": 3.0, "cycles": 6, "phase": 0.0 }
+    ],
+    "mist_band": {
+      "enabled": true,
+      "y_top": 60,
+      "y_bottom": 420,
+      "opacity": 0.16,
+      "drift_cycles": 1
+    }
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "duration_sec": 36.0,
+    "circular_pad_sec": 2.0,
+    "target_lufs": -16.0,
+    "true_peak_limit": 0.724436,
+    "beds": [
+      { "name": "music_bed", "path": "audio/music_bed.wav", "gain_db": -6.0, "xfade_sec": 1.6 },
+      { "name": "ambient_bed", "path": "audio/ambient_bed.wav", "gain_db": -11.0, "xfade_sec": 1.4 }
+    ],
+    "spatial_sources": [
+      {
+        "name": "silver_forge",
+        "path": "audio/silver_forge.wav",
+        "x_world": 1850.0,
+        "gain_db": -7.5,
+        "falloff_px": 950.0,
+        "pan_strength": 0.85
+      },
+      {
+        "name": "waterwheel",
+        "path": "audio/waterwheel.wav",
+        "x_world": 3200.0,
+        "gain_db": -8.0,
+        "falloff_px": 900.0,
+        "pan_strength": 0.85
+      }
+    ]
+  }
+}

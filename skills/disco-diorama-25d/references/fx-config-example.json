@@ -1,0 +1,54 @@
+{
+  "fps": 30,
+  "duration": 6.0,
+  "gamma": 1.02,
+  "noir_grade": true,
+  "cinema_film": {
+    "soften": 0.48,
+    "halation": 0.36,
+    "grain": 3.8,
+    "teal_shadows": 0.16
+  },
+  "vignette": 0.16,
+  "weather": "rain",
+  "particles": 115,
+  "camera_zoom": 0.024,
+  "camera_pan_x": 20.0,
+  "camera_pan_y": 8.0,
+  "cutout_qa_out": "cutout_qa_magenta.jpg",
+  "clean_plates": [
+    {
+      "path": "clean_umbrella_roi.png",
+      "roi_box": [500, 520, 840, 920],
+      "ellipses": [[665, 715, 88, 155]],
+      "feather": 17
+    }
+  ],
+  "sprites": [
+    {
+      "path": "sheet_umbrella_2x2.png",
+      "ref_char": "ref_umbrella.png",
+      "layout": "2x2",
+      "bg_mode": "green",
+      "x0": 668,
+      "y0": 858,
+      "x1": 668,
+      "y1": 858,
+      "height": 108,
+      "cel_fps": 4.5,
+      "frame_offset": 0,
+      "loop_motion": "cycle",
+      "shadow": true,
+      "reflection": 0.18
+    }
+  ],
+  "ripples": {
+    "polygons": [[[420, 740], [820, 560], [940, 720], [580, 1060]]]
+  },
+  "lights": [
+    { "x": 735, "y": 385, "radius": 85, "r": 255, "g": 55, "b": 30, "base": 0.12, "amp": 0.08, "freq": 2.1, "phase": 0.0 }
+  ],
+  "steam": [
+    { "x": 1268, "y": 400, "rise_px": 115, "sway_px": 14, "puffs": 8, "opacity": 0.20 }
+  ]
+}
