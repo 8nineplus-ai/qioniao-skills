@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.mp4
+*.wav
+*.mov
+*.gif
+*.webp
+*.zip
+.venv/
+dist/
+build/
